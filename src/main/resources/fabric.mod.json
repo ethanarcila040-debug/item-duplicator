@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "itemduplicator",
+  "version": "${version}",
+  "name": "Item Duplicator",
+  "description": "Press Z to duplicate the item in your main hand.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.itemduplicator.ItemDuplicator"],
+    "client": ["com.example.itemduplicator.ItemDuplicatorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
